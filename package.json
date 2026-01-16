@@ -1,0 +1,18 @@
+{
+  "name": "basic-async-pubsub-system-blog-example",
+  "version": "1.0.0",
+  "description": "Basic async pubsub system example for medium blog publication to explain how pubsub works",
+  "license": "ISC",
+  "author": "Rene Rodriguez L",
+  "type": "commonjs",
+  "main": "app.ts",
+  "scripts": {
+    "start": "npx tsx src/app.ts",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.19.7",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  }
+}
