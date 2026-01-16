@@ -29,6 +29,9 @@ Very few understand:
 
 This project focuses on **the mechanics**, not production-grade durability.
 
+You can find the explanation in detailed in my blog post:
+[How to Build a Pub/Sub System from Scratch (and Understand How It Really Works)](https://medium.com/@_RR/d6d05c81de8d)
+
 ---
 
 ## Features
